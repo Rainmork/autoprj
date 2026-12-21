@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>AutoPrj</title>
+  </head>
+  <body>
+    <header class="header">
+      <h2 class="header__title">Журнал авто</h2>
+      <button class="header__button button">+ Новий запис</button>
+      <button type="button" class="add-car button">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3 17v-4l2-5q.4-1 1.5-1H12M17 11l2 2v4H3M3 13h16" />
+          <path d="M5 17v3M17 17v3M6 15h2M14 15h2M19 2v6M16 5h6" />
+        </svg>
+      </button>
+    </header>
+    <main class="main">
+      <video class="main__video" autoplay muted loop playsinline>
+        <source src="video/traffic.mp4" type="video/mp4">
+      </video>
+    </main>
+  </body>
+</html>
