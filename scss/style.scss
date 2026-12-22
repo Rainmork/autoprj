@@ -55,9 +55,98 @@ textarea {
 
 .main {
   position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  z-index: 0;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgba(42, 27, 77, 0.85),
+      rgba(184, 50, 90, 0.7) 85%,
+      rgba(255, 138, 61, 0.55)
+    );
+  }
 
   &__video {
     position: absolute;
+    inset: 0px 0px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  }
+
+  &__content {
+    position: relative;
+    max-width: 100%;
+    padding: 50px 20px;
+    margin: auto;
   }
 }
 
+.car {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: $main-color;
+
+  @media (max-width: 700px){
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  &__item {
+  }
+
+  &__img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  &__card {
+    inset: 0px 0px;
+    border-radius: 5px;
+    overflow: hidden;
+    background: rgb(0 0 0 / 0.4);
+    backdrop-filter: blur(6px) brightness(0.8) saturate(1.5);
+  }
+}
+
+.vin-modal {
+  background: rgb(0 0 0 / 0);
+  border: 0;
+  &::backdrop {
+    background: linear-gradient(
+      to top,
+      rgba(42, 27, 77, 0.85),
+      rgba(184, 50, 90, 0.7) 65%,
+      rgba(255, 138, 61, 0.55)
+    );
+    backdrop-filter: blur(6px);
+  }
+
+  &__form {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__input {
+    background: rgb(0 0 0 / 0);
+    border-radius: 8px;
+    border-width: 1px;
+    border-color: rgba(42, 27, 77, 0.85);
+    padding: 10px;
+
+    &::placeholder {
+      
+    }
+  }
+}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -36,15 +36,55 @@
     </header>
     <main class="main">
       <video class="main__video" autoplay muted loop playsinline>
-        <source src="video/traffic.mp4" type="video/mp4">
+        <source src="assets/video/traffic_short.mp4" type="video/mp4" />
       </video>
+      <div class="main__content">
+        <ul class="car">
+          <li class="car__item">
+            <article class="car__card">
+              <img class="car__img" src="assets/images/audi_a6.jpg" alt="Audi A6" />
+              <h3>Audi A6</h3>
+              <p>2016</p>
+            </article>
+          </li>
+          <li class="car__item">
+            <article class="car__card">
+              <img class="car__img" src="assets/images/bmw_f10.jpg" alt="BMW F10" />
+              <h3>BMW F10</h3>
+              <p>2016</p>
+            </article>
+          </li>
+          <li class="car__item">
+            <article class="car__card">
+              <img class="car__img" src="assets/images/honda_accord.jpg" alt="Honda Accord" />
+              <h3>Honda Accord</h3>
+              <p>2019</p>
+            </article>
+          </li>
+        </ul>
+      </div>
     </main>
   </body>
   <dialog class="vin-modal">
-    <form action="">
-      <label for="vin">VIN</label>
-      <input class="vin-modal__input" type="text" name="VIN" id="vin">
-      <button class="vin-modal__close">X</button>
+    <form class="vin-modal__form" action="">
+      <label for="vin"></label>
+      <input class="vin-modal__input" type="text" name="VIN" id="vin" />
+      <button class="vin-modal__close" type="button">
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3 17v-4l2-5q.4-1 1.5-1H12M17 11l2 2v4H3M3 13h16" />
+          <path d="M5 17v3M17 17v3M6 15h2M14 15h2M16.5 2.5l5 5M21.5 2.5l-5 5" />
+        </svg>
+      </button>
     </form>
   </dialog>
 </html>

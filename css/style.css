@@ -51,9 +51,77 @@ textarea {
 
 .main {
   position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  z-index: 0;
+}
+.main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(42, 27, 77, 0.85), rgba(184, 50, 90, 0.7) 85%, rgba(255, 138, 61, 0.55));
 }
 .main__video {
   position: absolute;
+  inset: 0px 0px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+.main__content {
+  position: relative;
+  max-width: 100%;
+  padding: 50px 20px;
+  margin: auto;
+}
+
+.car {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  color: whitesmoke;
+}
+@media (max-width: 700px) {
+  .car {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.car__img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+.car__card {
+  inset: 0px 0px;
+  border-radius: 5px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(6px) brightness(0.8) saturate(1.5);
+}
+
+.vin-modal {
+  background: rgba(0, 0, 0, 0);
+  border: 0;
+}
+.vin-modal::backdrop {
+  background: linear-gradient(to top, rgba(42, 27, 77, 0.85), rgba(184, 50, 90, 0.7) 65%, rgba(255, 138, 61, 0.55));
+  backdrop-filter: blur(6px);
+}
+.vin-modal__form {
+  display: flex;
+  justify-content: space-between;
+}
+.vin-modal__input {
+  background: rgba(0, 0, 0, 0);
+  border-radius: 8px;
+  border-width: 1px;
+  border-color: rgba(42, 27, 77, 0.85);
+  padding: 10px;
 }
 
 /*# sourceMappingURL=style.css.map */
