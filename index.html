@@ -9,29 +9,32 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
       rel="stylesheet"
     />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/style.css" />
     <script src="js/main.js" defer></script>
     <title>AutoPrj</title>
   </head>
   <body>
     <header class="header">
-      <h2 class="header__title">Журнал авто</h2>
-      <button class="header__button button">+ Новий запис</button>
-      <button type="button" class="add-car button">
-        <svg
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M3 17v-4l2-5q.4-1 1.5-1H12M17 11l2 2v4H3M3 13h16" />
-          <path d="M5 17v3M17 17v3M6 15h2M14 15h2M19 2v6M16 5h6" />
-        </svg>
+      <h1 class="header__title">Bortlog</h1>
+      <div class="header-btns">
+        <button class="header__button button">+ Новий запис</button>
+        <button type="button" class="add-car button">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 17v-4l2-5q.4-1 1.5-1H12M17 11l2 2v4H3M3 13h16" />
+            <path d="M5 17v3M17 17v3M6 15h2M14 15h2M19 2v6M16 5h6" />
+          </svg>
+      </div>
       </button>
     </header>
     <main class="main">
@@ -64,27 +67,26 @@
         </ul>
       </div>
     </main>
+    <dialog class="vin-modal">
+      <form class="vin-modal__form" action="">
+        <input class="vin-modal__input" type="text" name="VIN" id="vin" aria-label="він" placeholder="Введіть VIN" />
+        <button class="vin-modal__close" type="button" aria-label="Закрити">
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 17v-4l2-5q.4-1 1.5-1H12M17 11l2 2v4H3M3 13h16" />
+            <path d="M5 17v3M17 17v3M6 15h2M14 15h2M16.5 2.5l5 5M21.5 2.5l-5 5" />
+          </svg>
+        </button>
+      </form>
+    </dialog>
   </body>
-  <dialog class="vin-modal">
-    <form class="vin-modal__form" action="">
-      <label for="vin"></label>
-      <input class="vin-modal__input" type="text" name="VIN" id="vin" />
-      <button class="vin-modal__close" type="button">
-        <svg
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="1.8"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M3 17v-4l2-5q.4-1 1.5-1H12M17 11l2 2v4H3M3 13h16" />
-          <path d="M5 17v3M17 17v3M6 15h2M14 15h2M16.5 2.5l5 5M21.5 2.5l-5 5" />
-        </svg>
-      </button>
-    </form>
-  </dialog>
 </html>

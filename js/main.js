@@ -3,6 +3,8 @@ const dialog = document.querySelector('.vin-modal');
 const dialogClose = document.querySelector('.vin-modal__close');
 const carList = document.querySelector('.car');
 
+const carItem = document.createElement('ul')
+
 addCar.addEventListener('click', () => {
   dialog.showModal();
 });
